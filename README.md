@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Buse Nur Yurdakul 👋
 
-<!--
-**Busenuryurdakul/Busenuryurdakul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software developer building backend systems, web projects, and AI-powered tools.**
 
-Here are some ideas to get you started:
+I enjoy turning ideas into useful software and exploring clean architecture, SaaS platforms, and practical developer tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+## Featured work
+
+- [masterfabric-go](https://github.com/Busenuryurdakul/masterfabric-go) — Multi-tenant SaaS backend built with Go, RBAC, and clean/hexagonal architecture.
+- [agentic-app-reporter](https://github.com/Busenuryurdakul/agentic-app-reporter) — Go project exploring agentic applications.
+- [dashboard](https://github.com/Busenuryurdakul/dashboard) · [yuvmi](https://github.com/Busenuryurdakul/yuvmi) — Web projects in my repositories.
+
+## GitHub
+
+[![GitHub profile](https://img.shields.io/badge/GitHub-Busenuryurdakul-181717?style=for-the-badge&logo=github)](https://github.com/Busenuryurdakul)
+
+---
+
+*Always learning, building, and improving.*
