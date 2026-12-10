@@ -1,8 +1,16 @@
-# Hi, I’m Buse Nur Yurdakul 👋
+# Hi, I’m Buse Nur Yurdakul! 👋
 
-**Software developer building backend systems, web projects, and AI-powered tools.**
+🛠️ Constantly learning and growing in software development.
 
-I enjoy turning ideas into useful software and exploring clean architecture, SaaS platforms, and practical developer tools.
+✔️ Passionate about building practical, scalable software.
+
+👩‍💻 Software Developer working with Go backends and TypeScript web projects.
+
+🚀 Interested in SaaS platforms, APIs, and agentic AI applications.
+
+✨ Focused on clean architecture, creative problem-solving, and continuous improvement.
+
+💻 Exploring agentic tools while building backend and CLI projects.
 
 ## What I work with
 
