@@ -1,10 +1,10 @@
-# Hi, I’m Buse Nur Yurdakul! 👋
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&duration=2500&pause=900&size=20&color=C792EA&background=011627&center=true&vCenter=true&width=1050&height=50&lines=Hi+%F0%9F%91%8B+I%27m+Buse+Nur+Yurdakul!;Software+Developer;Building+Go+backends+and+AI-powered+apps" alt="Hi, I’m Buse Nur Yurdakul — Software Developer" />
+</div>
 
 🛠️ Constantly learning and growing in software development.
 
 ✔️ Passionate about building practical, scalable software.
-
-👩‍💻 Software Developer working with Go backends and TypeScript web projects.
 
 🚀 Interested in SaaS platforms, APIs, and agentic AI applications.
 
