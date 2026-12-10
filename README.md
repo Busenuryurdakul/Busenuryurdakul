@@ -16,9 +16,13 @@ I enjoy turning ideas into useful software and exploring clean architecture, Saa
 - [agentic-app-reporter](https://github.com/Busenuryurdakul/agentic-app-reporter) — Go project exploring agentic applications.
 - [dashboard](https://github.com/Busenuryurdakul/dashboard) · [yuvmi](https://github.com/Busenuryurdakul/yuvmi) — Web projects in my repositories.
 
-## GitHub
+## GitHub activity
 
-[![GitHub profile](https://img.shields.io/badge/GitHub-Busenuryurdakul-181717?style=for-the-badge&logo=github)](https://github.com/Busenuryurdakul)
+<div align="center">
+  <img src="https://kgnio-profile-card.vercel.app/api/card?user=Busenuryurdakul&theme=midnight" alt="GitHub profile statistics" />
+</div>
+
+Explore my [repositories and contribution activity](https://github.com/Busenuryurdakul?tab=overview).
 
 ---
 
